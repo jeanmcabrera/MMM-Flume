@@ -1,0 +1,35 @@
+.mmm-flume {
+    padding: 10px;
+}
+
+.mmm-flume h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-bottom: 1px solid #666;
+    padding-bottom: 5px;
+}
+
+.mmm-flume .daily-usage,
+.mmm-flume .hourly-usage {
+    margin-bottom: 20px;
+}
+
+.mmm-flume ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.mmm-flume li {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.mmm-flume .daily-usage li {
+    color: #fff;
+}
+
+.mmm-flume .hourly-usage li {
+    color: #ddd;
+} 
